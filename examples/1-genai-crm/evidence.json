@@ -1,0 +1,5 @@
+{
+  "commit": "a3f91c2",
+  "measured_on": "2026-11-18",
+  "values": {"reply_acceptance_rate": 0.78, "p95_latency_ms": 1840, "test_coverage": 0.71}
+}

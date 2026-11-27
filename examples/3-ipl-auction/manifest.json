@@ -1,0 +1,15 @@
+{
+  "student": "Year 3 student",
+  "title": "IPL Auction Decision Model",
+  "year": 3,
+  "repo": "github.com/example/ipl-auction-model",
+  "head_commit": "e51aa08",
+  "claims": [
+    {"id": "c1",
+     "text": "Predicts whether a player sells above base price, ROC-AUC 0.80 on the 2025 auction held out",
+     "check": {"field": "roc_auc", "op": ">=", "value": 0.80}},
+    {"id": "c2",
+     "text": "Calibrated, with a Brier score below 0.15",
+     "check": {"field": "brier", "op": "<=", "value": 0.15}}
+  ]
+}

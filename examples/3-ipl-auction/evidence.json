@@ -1,0 +1,5 @@
+{
+  "commit": "c77f130",
+  "measured_on": "2026-11-19",
+  "values": {"roc_auc": 0.81, "brier": 0.14}
+}

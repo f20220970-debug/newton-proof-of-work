@@ -1,0 +1,15 @@
+{
+  "student": "Year 2 student",
+  "title": "Delivery Route Optimisation",
+  "year": 2,
+  "repo": "github.com/example/route-optimisation",
+  "head_commit": "7b20de4",
+  "claims": [
+    {"id": "c1",
+     "text": "Cuts total route distance by 18% against a nearest-neighbour baseline",
+     "check": {"field": "distance_reduction", "op": ">=", "value": 0.18}},
+    {"id": "c2",
+     "text": "Solves a 200-stop instance in under 5 seconds",
+     "check": {"field": "solve_time_s", "op": "<=", "value": 5.0}}
+  ]
+}

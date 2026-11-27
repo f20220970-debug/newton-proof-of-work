@@ -1,0 +1,17 @@
+{
+  "student": "Year 1 student",
+  "title": "GenAI CRM",
+  "year": 1,
+  "repo": "github.com/example/genai-crm",
+  "head_commit": "a3f91c2",
+  "claims": [
+    {"id": "c1",
+     "text": "Drafts CRM replies accepted without edit 75% of the time, on a held-out inbox of 400 threads",
+     "check": {"field": "reply_acceptance_rate", "op": ">=", "value": 0.75}},
+    {"id": "c2",
+     "text": "Returns a draft in under 2 seconds at p95",
+     "check": {"field": "p95_latency_ms", "op": "<=", "value": 2000}},
+    {"id": "c3",
+     "text": "Built with a production-grade architecture"}
+  ]
+}
